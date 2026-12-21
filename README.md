@@ -1,8 +1,8 @@
 ## Hey there!
 
-I'm Jude, an Honours Mathematics student at the University of Waterloo, specializing in combinatorics & optimization and minoring in computing. I aim to create accessible software to explore mathematical ideas. Just about anything can be made better with code!
+I'm Jude, an Honours Mathematics student at the University of Waterloo, specializing in combinatorics & optimization (C&O) and minoring in computing. I like building low-latency, high-usability software focused on mathematical and algorithmic problems.
 
-Check out my portfolio and some of my featured projects [here](https://portfolio.jude-tuladhar.workers.dev/)
+Check out my portfolio [here](https://portfolio.jude-tuladhar.workers.dev/)
 
 Want to chat? You can reach out to me via...
 
