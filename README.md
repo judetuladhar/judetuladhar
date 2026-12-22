@@ -3,6 +3,7 @@
 I'm Jude, an Honours Mathematics student at the University of Waterloo, specializing in combinatorics & optimization (C&O) and minoring in computing. I like building low-latency, high-usability software focused on mathematical and algorithmic problems.
 
 Check out my portfolio [here](https://portfolio.jude-tuladhar.workers.dev/)
+<img width="1470" height="794" alt="Screenshot 2026-12-22 at 6 26 05 AM" src="https://github.com/user-attachments/assets/f3da5db6-26a1-4188-9d85-0866184098ca" />
 
 Want to chat? You can reach out to me via...
 
